@@ -1,0 +1,12 @@
+{
+  "versao": "0.1.0",
+  "notas": "Primeira versão do Sincro PDV",
+  "publicadaEm": "2026-12-08T01:56:13Z",
+  "instalador": {
+    "nome": "SincroPDV_0.1.0_setup.exe",
+    "url": "https://api.github.com/repos/coerv07/SYNCRO_pdv_releases/releases/assets/848274626",
+    "tamanho": 6604021,
+    "sha256": "f29089ecfafda6f3a7492d73677fcfda8f16f637d5b83fa8afeb37d8570d711e",
+    "assinatura": "TGX/xUNGPOIo8M9iqGHch2yc88STUI1oZgUHZlUojmBnCSHRdvU8aU/7lG3+pK1nzCe/CFQNMQyZ0z143wiQDg=="
+  }
+}
