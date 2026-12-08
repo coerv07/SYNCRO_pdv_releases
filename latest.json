@@ -1,12 +1,12 @@
 {
-  "versao": "0.2.0",
-  "notas": "Tela de Venda (caixa): dinheiro, PIX e cartão, troco e vendas do dia. Cadastro de produtos e entrada de mercadoria no estoque. Janela com botões próprios.",
-  "publicadaEm": "2026-12-08T18:45:32Z",
+  "versao": "0.3.0",
+  "notas": "Clientes: cadastro (F5) com nome, CPF, telefone, nascimento e últimas compras. Na venda, digite o CPF do cliente no mesmo campo dos produtos e Enter: com cadastro entra na hora; sem cadastro pergunta se quer cadastrar (só o nome) ou segue sem cliente.",
+  "publicadaEm": "2026-12-08T19:29:42Z",
   "instalador": {
-    "nome": "SincroPDV_0.2.0_setup.exe",
-    "url": "https://api.github.com/repos/coerv07/SYNCRO_pdv_releases/releases/assets/851802155",
-    "tamanho": 8487408,
-    "sha256": "525a077947e8e9b374cd94bc1415810e06b56023064090c9930dc102ffc9687c",
-    "assinatura": "i2QuW2G2qvYpocYxSeVE9Vzwk3R7tBptlrSAA/1hMz+THTtbXricsZCCMUFtaA3CFwmxl1mndbDaAZeyDJ/4BA=="
+    "nome": "SincroPDV_0.3.0_setup.exe",
+    "url": "https://api.github.com/repos/coerv07/SYNCRO_pdv_releases/releases/assets/851964242",
+    "tamanho": 8507153,
+    "sha256": "4e4ceb4e4446bbe043ba235a66ff0a7860d77011c82c73712370de89b9f9d0a3",
+    "assinatura": "A65h31yGfq9GLaafa2fwOuXgLqTRW23LNaBdSRMLvOp9N6dCZ7l18EyqG03i1tmOxy8fx6XnwL/aNOipEOZDBQ=="
   }
 }
