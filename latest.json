@@ -1,12 +1,12 @@
 {
-  "versao": "0.3.0",
-  "notas": "Clientes: cadastro (F5) com nome, CPF, telefone, nascimento e últimas compras. Na venda, digite o CPF do cliente no mesmo campo dos produtos e Enter: com cadastro entra na hora; sem cadastro pergunta se quer cadastrar (só o nome) ou segue sem cliente.",
-  "publicadaEm": "2026-12-08T19:29:42Z",
+  "versao": "0.3.1",
+  "notas": "Clientes por nome e celular, sem CPF (o CPF já gravado é apagado). Na venda, digite o celular ou o nome do cliente no campo dos produtos. Endereço para entrega e observação continuam, opcionais.",
+  "publicadaEm": "2026-12-08T21:19:44Z",
   "instalador": {
-    "nome": "SincroPDV_0.3.0_setup.exe",
-    "url": "https://api.github.com/repos/coerv07/SYNCRO_pdv_releases/releases/assets/851964242",
-    "tamanho": 8507153,
-    "sha256": "4e4ceb4e4446bbe043ba235a66ff0a7860d77011c82c73712370de89b9f9d0a3",
-    "assinatura": "A65h31yGfq9GLaafa2fwOuXgLqTRW23LNaBdSRMLvOp9N6dCZ7l18EyqG03i1tmOxy8fx6XnwL/aNOipEOZDBQ=="
+    "nome": "SincroPDV_0.3.1_setup.exe",
+    "url": "https://api.github.com/repos/coerv07/SYNCRO_pdv_releases/releases/assets/852353322",
+    "tamanho": 8507026,
+    "sha256": "ebeb53bdfdb7860c954ad3ee49e48daacee63ecf431b21643ae47f14b6b73837",
+    "assinatura": "ahQVmqtK8kwq6aCeJc2keggM+Nebq7H9uoOxHORr5ubNiRBa3ROxchJpmMgscni46h7gY1XNVYgBpd04iUWaAQ=="
   }
 }
