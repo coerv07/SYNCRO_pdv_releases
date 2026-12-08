@@ -1,12 +1,12 @@
 {
-  "versao": "0.1.1",
-  "notas": "Teste da atualização automática (sem mudanças na tela)",
-  "publicadaEm": "2026-12-08T01:59:12Z",
+  "versao": "0.1.2",
+  "notas": "Abrir o programa de novo agora traz a janela que já está aberta, em vez de abrir uma segunda. Se uma atualização falhar, o sistema abre de novo sozinho.",
+  "publicadaEm": "2026-12-08T02:10:47Z",
   "instalador": {
-    "nome": "SincroPDV_0.1.1_setup.exe",
-    "url": "https://api.github.com/repos/coerv07/SYNCRO_pdv_releases/releases/assets/848282571",
-    "tamanho": 6604021,
-    "sha256": "e7e2638467f008deaa50e18da4a38d9abc388a6ec8d63668df49a71683c6bb8e",
-    "assinatura": "i+FJCoVJVICjycMfQhjrGWzs64O3nxJ+A3QYJu30JRGRJsEUUof6kPwsyQtUoa94FXlrqPelZ0WVjmyLVLu+Dg=="
+    "nome": "SincroPDV_0.1.2_setup.exe",
+    "url": "https://api.github.com/repos/coerv07/SYNCRO_pdv_releases/releases/assets/848318056",
+    "tamanho": 6605558,
+    "sha256": "ebaefe6f8146f6636f746d4aca6cb0a55b99828f86491226df8cb775775f7c31",
+    "assinatura": "wZw0Zco/gW9FNmy7fQ7BS1ARiHlkFlFpXNtnz7RPQKbg8C6q18kYtawur7FQ/ociGRhT8ucY0bIMwiB6Tna0Aw=="
   }
 }
