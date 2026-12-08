@@ -1,12 +1,12 @@
 {
-  "versao": "0.1.2",
-  "notas": "Abrir o programa de novo agora traz a janela que já está aberta, em vez de abrir uma segunda. Se uma atualização falhar, o sistema abre de novo sozinho.",
-  "publicadaEm": "2026-12-08T02:10:47Z",
+  "versao": "0.2.0",
+  "notas": "Tela de Venda (caixa): dinheiro, PIX e cartão, troco e vendas do dia. Cadastro de produtos e entrada de mercadoria no estoque. Janela com botões próprios.",
+  "publicadaEm": "2026-12-08T18:45:32Z",
   "instalador": {
-    "nome": "SincroPDV_0.1.2_setup.exe",
-    "url": "https://api.github.com/repos/coerv07/SYNCRO_pdv_releases/releases/assets/848318056",
-    "tamanho": 6605558,
-    "sha256": "ebaefe6f8146f6636f746d4aca6cb0a55b99828f86491226df8cb775775f7c31",
-    "assinatura": "wZw0Zco/gW9FNmy7fQ7BS1ARiHlkFlFpXNtnz7RPQKbg8C6q18kYtawur7FQ/ociGRhT8ucY0bIMwiB6Tna0Aw=="
+    "nome": "SincroPDV_0.2.0_setup.exe",
+    "url": "https://api.github.com/repos/coerv07/SYNCRO_pdv_releases/releases/assets/851802155",
+    "tamanho": 8487408,
+    "sha256": "525a077947e8e9b374cd94bc1415810e06b56023064090c9930dc102ffc9687c",
+    "assinatura": "i2QuW2G2qvYpocYxSeVE9Vzwk3R7tBptlrSAA/1hMz+THTtbXricsZCCMUFtaA3CFwmxl1mndbDaAZeyDJ/4BA=="
   }
 }
