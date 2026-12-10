@@ -1,12 +1,12 @@
 {
-  "versao": "0.3.1",
-  "notas": "Clientes por nome e celular, sem CPF (o CPF já gravado é apagado). Na venda, digite o celular ou o nome do cliente no campo dos produtos. Endereço para entrega e observação continuam, opcionais.",
-  "publicadaEm": "2026-12-08T21:19:44Z",
+  "versao": "0.3.2",
+  "notas": "Leitor 2D (QR Code): lê também o quadradinho da caixa de remédio. Na venda, caixa vencida não entra; na entrada, lote e validade já vêm preenchidos.",
+  "publicadaEm": "2026-12-10T17:19:33Z",
   "instalador": {
-    "nome": "SincroPDV_0.3.1_setup.exe",
-    "url": "https://api.github.com/repos/coerv07/SYNCRO_pdv_releases/releases/assets/852353322",
-    "tamanho": 8507026,
-    "sha256": "ebeb53bdfdb7860c954ad3ee49e48daacee63ecf431b21643ae47f14b6b73837",
-    "assinatura": "ahQVmqtK8kwq6aCeJc2keggM+Nebq7H9uoOxHORr5ubNiRBa3ROxchJpmMgscni46h7gY1XNVYgBpd04iUWaAQ=="
+    "nome": "SincroPDV_0.3.2_setup.exe",
+    "url": "https://api.github.com/repos/coerv07/SYNCRO_pdv_releases/releases/assets/861431990",
+    "tamanho": 8508502,
+    "sha256": "5ea7482d72a8990525b3408a84f8ae94a7c71aa6bd23f3046e0a21438bdf3903",
+    "assinatura": "tWFTP8iSU+EMXenXIeTP2E1o4tE3knxQkvq7AWbeaf/xLnNlhK0d9pPAtuHZMp2BDBXO9FwNcdB6jKMHMxjuAg=="
   }
 }
