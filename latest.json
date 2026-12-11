@@ -1,12 +1,12 @@
 {
-  "versao": "0.3.2",
-  "notas": "Leitor 2D (QR Code): lê também o quadradinho da caixa de remédio. Na venda, caixa vencida não entra; na entrada, lote e validade já vêm preenchidos.",
-  "publicadaEm": "2026-12-10T17:19:33Z",
+  "versao": "0.3.3",
+  "notas": "Remédio que não está cadastrado: bipou ou procurou, o nome já vem preenchido; você põe o preço. Comprovante da venda: escolha a impressora em Configurações; F9 imprime e F8 salva a foto (PNG) na Área de trabalho.",
+  "publicadaEm": "2026-12-11T16:08:01Z",
   "instalador": {
-    "nome": "SincroPDV_0.3.2_setup.exe",
-    "url": "https://api.github.com/repos/coerv07/SYNCRO_pdv_releases/releases/assets/861431990",
-    "tamanho": 8508502,
-    "sha256": "5ea7482d72a8990525b3408a84f8ae94a7c71aa6bd23f3046e0a21438bdf3903",
-    "assinatura": "tWFTP8iSU+EMXenXIeTP2E1o4tE3knxQkvq7AWbeaf/xLnNlhK0d9pPAtuHZMp2BDBXO9FwNcdB6jKMHMxjuAg=="
+    "nome": "SincroPDV_0.3.3_setup.exe",
+    "url": "https://api.github.com/repos/coerv07/SYNCRO_pdv_releases/releases/assets/866141319",
+    "tamanho": 8880331,
+    "sha256": "2f01d068124b6a7fc0dfdac04c3728873a967f90112fb274632246029e54818a",
+    "assinatura": "E6i2MrC0blhJXrlghjoKQz3r7eFBCROFZHqY9CKsMXgAQAt+8A/1Stu7fXqmT29RyRTXQ8B8q1il5+5M4GCkAw=="
   }
 }
