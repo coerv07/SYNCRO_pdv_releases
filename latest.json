@@ -1,12 +1,12 @@
 {
-  "versao": "0.3.3",
-  "notas": "Remédio que não está cadastrado: bipou ou procurou, o nome já vem preenchido; você põe o preço. Comprovante da venda: escolha a impressora em Configurações; F9 imprime e F8 salva a foto (PNG) na Área de trabalho.",
-  "publicadaEm": "2026-12-11T16:08:01Z",
+  "versao": "0.3.4",
+  "notas": "Cada pessoa entra com login e senha: na primeira vez, a tela de entrada mostra qual usar e pede para trocar. Entrada de produtos pela nota do fornecedor (arquivo XML): F7 na Entrada, conferindo item por item. Backup automático de hora em hora e ao fechar, com restauração pela tela Backup. Desconto acima de 10% em genérico e similar pede a senha do administrador.",
+  "publicadaEm": "2026-12-24T20:48:20Z",
   "instalador": {
-    "nome": "SincroPDV_0.3.3_setup.exe",
-    "url": "https://api.github.com/repos/coerv07/SYNCRO_pdv_releases/releases/assets/866141319",
-    "tamanho": 8880331,
-    "sha256": "2f01d068124b6a7fc0dfdac04c3728873a967f90112fb274632246029e54818a",
-    "assinatura": "E6i2MrC0blhJXrlghjoKQz3r7eFBCROFZHqY9CKsMXgAQAt+8A/1Stu7fXqmT29RyRTXQ8B8q1il5+5M4GCkAw=="
+    "nome": "SincroPDV_0.3.4_setup.exe",
+    "url": "https://api.github.com/repos/coerv07/SYNCRO_pdv_releases/releases/assets/936690384",
+    "tamanho": 9107572,
+    "sha256": "b206b1fe9561b697ee598be64caac2331f30328aa1bdf9cf22530c00d7b9725d",
+    "assinatura": "sfk8vYiXZHcMqwHNW9td0avrreV+mk8qTqDmmbA8LyysMsyCvSWC9wqCWwrsS6drfuX3DI5gHFLdDKxZz0I5DA=="
   }
 }
