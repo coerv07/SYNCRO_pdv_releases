@@ -1,12 +1,12 @@
 {
-  "versao": "0.3.4",
-  "notas": "Cada pessoa entra com login e senha: na primeira vez, a tela de entrada mostra qual usar e pede para trocar. Entrada de produtos pela nota do fornecedor (arquivo XML): F7 na Entrada, conferindo item por item. Backup automático de hora em hora e ao fechar, com restauração pela tela Backup. Desconto acima de 10% em genérico e similar pede a senha do administrador.",
-  "publicadaEm": "2026-12-24T20:48:20Z",
+  "versao": "0.3.5",
+  "notas": "Validade no cadastro do produto: mostra a que vence primeiro e avisa quando está perto de vencer. Estoque atual no cadastro: dá para ver e corrigir, e fica registrado quem mudou. Promoção \"leve X por Y\" no cadastro: a venda avisa na hora, Enter aplica e Esc mantém o preço normal. Os dados já lançados continuam.",
+  "publicadaEm": "2026-12-26T22:30:37Z",
   "instalador": {
-    "nome": "SincroPDV_0.3.4_setup.exe",
-    "url": "https://api.github.com/repos/coerv07/SYNCRO_pdv_releases/releases/assets/936690384",
-    "tamanho": 9107572,
-    "sha256": "b206b1fe9561b697ee598be64caac2331f30328aa1bdf9cf22530c00d7b9725d",
-    "assinatura": "sfk8vYiXZHcMqwHNW9td0avrreV+mk8qTqDmmbA8LyysMsyCvSWC9wqCWwrsS6drfuX3DI5gHFLdDKxZz0I5DA=="
+    "nome": "SincroPDV_0.3.5_setup.exe",
+    "url": "https://api.github.com/repos/coerv07/SYNCRO_pdv_releases/releases/assets/948965128",
+    "tamanho": 9124579,
+    "sha256": "eba651e24f749ec83af5dbab60b3f854da26999822043b79344cdb3f08e8dee1",
+    "assinatura": "NB/ZuUvELGAC6RcQ7iA4oNrAvldC+0KPHAXxB4VnGsKN8DL1H/2ciCKllTVCVLnVAouQj0L9FsZrNQnPIWYvCg=="
   }
 }
