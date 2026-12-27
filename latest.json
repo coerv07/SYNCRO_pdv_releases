@@ -1,12 +1,12 @@
 {
-  "versao": "0.3.7",
-  "notas": "Venda para entrega: em F10, a tecla 5 confirma os dados do cliente e deixa a venda em aberto até o motoboy voltar com o pagamento. F11 mostra as entregas em aberto. Falteiro: Ctrl+F mostra o que acabou ou chegou no estoque mínimo e guarda o que o cliente pediu e não tinha.",
-  "publicadaEm": "2026-12-27T21:51:36Z",
+  "versao": "0.3.8",
+  "notas": "Consertos. Venda: se aparecer erro ao fechar, ela não foi gravada e dá para repetir; e ela não falha mais quando o programa está gravando outra coisa. Entrada pela nota: caixa com 10 ou mais cartelas ou frascos pergunta se vende separado ou a caixa inteira, e lembra da resposta; o código de barras não entra mais no nome do produto novo; genérico fora do catálogo já entra com o tipo, ou a tela pergunta. O que já está cadastrado não muda.",
+  "publicadaEm": "2026-12-27T22:15:39Z",
   "instalador": {
-    "nome": "SincroPDV_0.3.7_setup.exe",
-    "url": "https://api.github.com/repos/coerv07/SYNCRO_pdv_releases/releases/assets/954635569",
-    "tamanho": 9188415,
-    "sha256": "f4c0ac8004ffadab6365156c5d280b0d92da922c9ebe6cb82a4d49c7af21aa38",
-    "assinatura": "TrjTBASeGqo4/pzrxCOB2XGWhlqDfQyaeUgV25loasH1EV2my+YnLKbo6inC2SZPRj/WrW6KUtUnk+AISwLWAg=="
+    "nome": "SincroPDV_0.3.8_setup.exe",
+    "url": "https://api.github.com/repos/coerv07/SYNCRO_pdv_releases/releases/assets/954732562",
+    "tamanho": 9190792,
+    "sha256": "ab23a11637d3264feb3c4e68f79957927458646ccd35593115c98b08dde315e3",
+    "assinatura": "gqWAFlT4iXKgArPyXo8YuGaRtYQjRXy0OZSyfIDo8Sw9L2OJRDuV+VX/cwKpCQcR5M50/izkvBL5hsdYCPiIAw=="
   }
 }
