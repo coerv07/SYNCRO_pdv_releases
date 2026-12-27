@@ -1,12 +1,12 @@
 {
-  "versao": "0.3.5",
-  "notas": "Validade no cadastro do produto: mostra a que vence primeiro e avisa quando está perto de vencer. Estoque atual no cadastro: dá para ver e corrigir, e fica registrado quem mudou. Promoção \"leve X por Y\" no cadastro: a venda avisa na hora, Enter aplica e Esc mantém o preço normal. Os dados já lançados continuam.",
-  "publicadaEm": "2026-12-26T22:30:37Z",
+  "versao": "0.3.6",
+  "notas": "Perfis de acesso: o administrador escolhe o que cada pessoa vê e faz. Quem não é administrador passa a ser Caixa: vende, vê as vendas do dia, os clientes e os produtos. O Caixa dá até 10% de desconto em genérico e similar; mais que isso, outro preço ou cancelar uma venda pede a senha do administrador. Entrada, cadastro e preço de produto ficam com o administrador, que precisa trocar a senha admin. Usuários, impressora, backup e atualização agora ficam dentro de Configurações.",
+  "publicadaEm": "2026-12-27T21:32:09Z",
   "instalador": {
-    "nome": "SincroPDV_0.3.5_setup.exe",
-    "url": "https://api.github.com/repos/coerv07/SYNCRO_pdv_releases/releases/assets/948965128",
-    "tamanho": 9124579,
-    "sha256": "eba651e24f749ec83af5dbab60b3f854da26999822043b79344cdb3f08e8dee1",
-    "assinatura": "NB/ZuUvELGAC6RcQ7iA4oNrAvldC+0KPHAXxB4VnGsKN8DL1H/2ciCKllTVCVLnVAouQj0L9FsZrNQnPIWYvCg=="
+    "nome": "SincroPDV_0.3.6_setup.exe",
+    "url": "https://api.github.com/repos/coerv07/SYNCRO_pdv_releases/releases/assets/954555669",
+    "tamanho": 9151428,
+    "sha256": "a69fcbedc0ed19cc463471ea47229fb447ce3f42e89e7bf9b7c6de7f39b6c34d",
+    "assinatura": "acgZboj8PDGHqj939csq1sq2dc6jA9/NE7Y7GFsDo5iD2aKSAF/b6BCYIjm3DmiLy5rJHBzF9gb+MYKkkuTbDg=="
   }
 }
