@@ -1,12 +1,12 @@
 {
-  "versao": "0.3.6",
-  "notas": "Perfis de acesso: o administrador escolhe o que cada pessoa vê e faz. Quem não é administrador passa a ser Caixa: vende, vê as vendas do dia, os clientes e os produtos. O Caixa dá até 10% de desconto em genérico e similar; mais que isso, outro preço ou cancelar uma venda pede a senha do administrador. Entrada, cadastro e preço de produto ficam com o administrador, que precisa trocar a senha admin. Usuários, impressora, backup e atualização agora ficam dentro de Configurações.",
-  "publicadaEm": "2026-12-27T21:32:09Z",
+  "versao": "0.3.7",
+  "notas": "Venda para entrega: em F10, a tecla 5 confirma os dados do cliente e deixa a venda em aberto até o motoboy voltar com o pagamento. F11 mostra as entregas em aberto. Falteiro: Ctrl+F mostra o que acabou ou chegou no estoque mínimo e guarda o que o cliente pediu e não tinha.",
+  "publicadaEm": "2026-12-27T21:51:36Z",
   "instalador": {
-    "nome": "SincroPDV_0.3.6_setup.exe",
-    "url": "https://api.github.com/repos/coerv07/SYNCRO_pdv_releases/releases/assets/954555669",
-    "tamanho": 9151428,
-    "sha256": "a69fcbedc0ed19cc463471ea47229fb447ce3f42e89e7bf9b7c6de7f39b6c34d",
-    "assinatura": "acgZboj8PDGHqj939csq1sq2dc6jA9/NE7Y7GFsDo5iD2aKSAF/b6BCYIjm3DmiLy5rJHBzF9gb+MYKkkuTbDg=="
+    "nome": "SincroPDV_0.3.7_setup.exe",
+    "url": "https://api.github.com/repos/coerv07/SYNCRO_pdv_releases/releases/assets/954635569",
+    "tamanho": 9188415,
+    "sha256": "f4c0ac8004ffadab6365156c5d280b0d92da922c9ebe6cb82a4d49c7af21aa38",
+    "assinatura": "TrjTBASeGqo4/pzrxCOB2XGWhlqDfQyaeUgV25loasH1EV2my+YnLKbo6inC2SZPRj/WrW6KUtUnk+AISwLWAg=="
   }
 }
