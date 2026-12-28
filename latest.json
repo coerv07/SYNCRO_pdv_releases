@@ -1,12 +1,12 @@
 {
-  "versao": "0.3.8",
-  "notas": "Consertos. Venda: se aparecer erro ao fechar, ela não foi gravada e dá para repetir; e ela não falha mais quando o programa está gravando outra coisa. Entrada pela nota: caixa com 10 ou mais cartelas ou frascos pergunta se vende separado ou a caixa inteira, e lembra da resposta; o código de barras não entra mais no nome do produto novo; genérico fora do catálogo já entra com o tipo, ou a tela pergunta. O que já está cadastrado não muda.",
-  "publicadaEm": "2026-12-27T22:15:39Z",
+  "versao": "0.3.9",
+  "notas": "Caixa: a venda só libera depois de abrir o caixa com o fundo de troco. Na Venda, F4 faz sangria, suprimento e fechamento, com o valor contado, o do sistema e a diferença, e um relatório para imprimir ou salvar. Sangria pede a senha do administrador, e ele pode pôr um limite sem senha em cada perfil. Entrega: a tela pede o nome do entregador, e a entrega fica em trânsito até a baixa em F11, com papel assinado, foto, código ou a palavra do entregador, e o nome de quem recebeu. As vendas e os cadastros continuam.",
+  "publicadaEm": "2026-12-28T22:10:40Z",
   "instalador": {
-    "nome": "SincroPDV_0.3.8_setup.exe",
-    "url": "https://api.github.com/repos/coerv07/SYNCRO_pdv_releases/releases/assets/954732562",
-    "tamanho": 9190792,
-    "sha256": "ab23a11637d3264feb3c4e68f79957927458646ccd35593115c98b08dde315e3",
-    "assinatura": "gqWAFlT4iXKgArPyXo8YuGaRtYQjRXy0OZSyfIDo8Sw9L2OJRDuV+VX/cwKpCQcR5M50/izkvBL5hsdYCPiIAw=="
+    "nome": "SincroPDV_0.3.9_setup.exe",
+    "url": "https://api.github.com/repos/coerv07/SYNCRO_pdv_releases/releases/assets/961164400",
+    "tamanho": 9249850,
+    "sha256": "f38119e037bf434e4fd58c348eceb4f0da46be14a80fc6248a037dd697e841a3",
+    "assinatura": "lMxcHyAd60LTIb2GeR8nY1gyN4hfUromKDUbrvvbyXO7olOAhNRNfGp4Rwm9Y/yrwIf/ZpKlRfAtK/YkGIvbDQ=="
   }
 }
