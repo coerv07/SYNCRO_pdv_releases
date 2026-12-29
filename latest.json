@@ -1,12 +1,12 @@
 {
-  "versao": "0.3.9",
-  "notas": "Caixa: a venda só libera depois de abrir o caixa com o fundo de troco. Na Venda, F4 faz sangria, suprimento e fechamento, com o valor contado, o do sistema e a diferença, e um relatório para imprimir ou salvar. Sangria pede a senha do administrador, e ele pode pôr um limite sem senha em cada perfil. Entrega: a tela pede o nome do entregador, e a entrega fica em trânsito até a baixa em F11, com papel assinado, foto, código ou a palavra do entregador, e o nome de quem recebeu. As vendas e os cadastros continuam.",
-  "publicadaEm": "2026-12-28T22:10:40Z",
+  "versao": "0.3.10",
+  "notas": "Voltar uma versão: antes de atualizar, o Sincro guarda a versão de agora e uma cópia dos dados. Se a nova der problema, o administrador volta em Configurações, Atualização. Se ela nem abrir, use \"Sincro PDV - voltar versão\" no menu Iniciar do Windows.\n\nCusto em Produtos: o preço de custo aparece na lista e na ficha, ao lado do preço de venda, e dá para digitar. O caixa não vê o custo.",
+  "publicadaEm": "2026-12-29T01:45:39Z",
   "instalador": {
-    "nome": "SincroPDV_0.3.9_setup.exe",
-    "url": "https://api.github.com/repos/coerv07/SYNCRO_pdv_releases/releases/assets/961164400",
-    "tamanho": 9249850,
-    "sha256": "f38119e037bf434e4fd58c348eceb4f0da46be14a80fc6248a037dd697e841a3",
-    "assinatura": "lMxcHyAd60LTIb2GeR8nY1gyN4hfUromKDUbrvvbyXO7olOAhNRNfGp4Rwm9Y/yrwIf/ZpKlRfAtK/YkGIvbDQ=="
+    "nome": "SincroPDV_0.3.10_setup.exe",
+    "url": "https://api.github.com/repos/coerv07/SYNCRO_pdv_releases/releases/assets/962084062",
+    "tamanho": 10077549,
+    "sha256": "b082dddf65a0d10655a75cd306231a938293aac7c483442c5802614f1015d256",
+    "assinatura": "sBAGmq9ei9U49OhdYd5CHqo0PvppGhcdzhDIIUp3fuBDEnHDbT5Ea6+DB1gW8Ke/t4yYdbr4gXe7jAQLPBvnCA=="
   }
 }
