@@ -1,12 +1,12 @@
 {
-  "versao": "0.3.10",
-  "notas": "Voltar uma versão: antes de atualizar, o Sincro guarda a versão de agora e uma cópia dos dados. Se a nova der problema, o administrador volta em Configurações, Atualização. Se ela nem abrir, use \"Sincro PDV - voltar versão\" no menu Iniciar do Windows.\n\nCusto em Produtos: o preço de custo aparece na lista e na ficha, ao lado do preço de venda, e dá para digitar. O caixa não vê o custo.",
-  "publicadaEm": "2026-12-29T01:45:39Z",
+  "versao": "0.3.11",
+  "notas": "Entrega em duas vias: ao fechar uma venda para entrega, saem sozinhas a via do cliente e o comprovante de entrega, que o entregador traz assinado. Para tirar de novo, abra as entregas com F11, aperte F9 e escolha a via do cliente, a de entrega ou as duas.\n\nDados da entrega: agora cabem o CEP, o ponto de referência, como o cliente vai pagar na volta e o troco que o entregador precisa levar.\n\nImpressora comum: em Configurações, na parte da impressora, dá para escolher a folha A4.",
+  "publicadaEm": "2026-12-30T00:53:20Z",
   "instalador": {
-    "nome": "SincroPDV_0.3.10_setup.exe",
-    "url": "https://api.github.com/repos/coerv07/SYNCRO_pdv_releases/releases/assets/962084062",
-    "tamanho": 10077549,
-    "sha256": "b082dddf65a0d10655a75cd306231a938293aac7c483442c5802614f1015d256",
-    "assinatura": "sBAGmq9ei9U49OhdYd5CHqo0PvppGhcdzhDIIUp3fuBDEnHDbT5Ea6+DB1gW8Ke/t4yYdbr4gXe7jAQLPBvnCA=="
+    "nome": "SincroPDV_0.3.11_setup.exe",
+    "url": "https://api.github.com/repos/coerv07/SYNCRO_pdv_releases/releases/assets/968490940",
+    "tamanho": 10097477,
+    "sha256": "9ce4e683ab9999eecc82863108233806ffd83572d468dc76e3b6ec2abcbf4041",
+    "assinatura": "qsCSxEuR6x0L6iaUbxHXOJCtNv0KKRvQ1Vf4oQaw2ePYI9Ii1QkfqReuLNL/ZqjQmL/fS5vEBKnsee5lWcgaCw=="
   }
 }
